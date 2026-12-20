@@ -3,7 +3,7 @@
 
 package:
   name: r-upsetjs
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0591ac156154d22dd133384f7de518507f5123cb688cc8c10a5f3a4e7c55973a
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
